@@ -1,0 +1,34 @@
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-top: 2px solid hsl(174, 91%, 25%);
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: hsl(84, 3%, 67%);
+}
+.footer p{
+    font-size: 14px;
+}
+.footer-links i{
+    font-size: 20px;
+    color: hsl(84, 3%, 67%);
+    margin: 0 10px;
+    cursor: pointer;
+}
+.footer-links i:hover{
+    color: hsl(174, 91%, 25%);
+}
+
+/*---------- Media Query ----------*/
+@media screen and (max-width: 600px){
+    .footer{
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-links i{
+        margin: 20px 5px;
+    }
+}

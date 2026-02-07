@@ -1,0 +1,35 @@
+.contact{
+    width: 100%;
+    padding-bottom: 50px;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.contact form input, .contact form textarea{
+    width: 50%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    resize: none;
+    background-color: hsl(0, 1%, 21%);
+    color: hsl(90, 10%, 77%);
+}
+.contact span{
+    text-align: center;
+    margin: 20px 0;
+    display: block;
+    font-size: 14px;
+}
+
+/*---------------------------------Media Query---------------------------------*/
+@media screen and (max-width: 1200px){
+    .contact form input, .contact form textarea{
+        width: 80%;
+    }
+}

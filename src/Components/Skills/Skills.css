@@ -1,0 +1,49 @@
+.skills{
+    padding: 40px 0;
+    width: 100%;
+    height: fit-content;
+    overflow: hidden;
+    position: relative;
+}
+.skill-list{
+    display: flex;
+    animation: marquee 15s linear infinite;
+}
+.skill-list img{
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    border-radius: 50%;
+}
+.skill-list li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20vw;
+    flex-shrink: 0;
+    white-space: nowrap;
+
+}
+.skill-list:hover{
+    animation-play-state: paused;
+}
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-140vw);
+    }
+}
+
+/*--------------Media Query-----------------*/
+@media screen and (max-width: 800px){
+    .skill-list img{
+        width: 80px;
+        height: 80px;
+    }
+    .skill-list li{
+        width: 30vw;
+    }
+}

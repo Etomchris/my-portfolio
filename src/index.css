@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: Poppins, sans-serif;
+}
+html{
+  scroll-behavior: smooth;
+}
+a{
+  cursor: pointer;
+}
+/* This changes all the animations globally */
+:root {
+  --animate-duration: 800ms;
+}
+body{
+  background-color: #111111;
+  color: #fff;
+  overflow-x: hidden;
+}
+.container{
+  padding-left: 10%;
+  padding-right: 10%;
+}
+.btn{
+  background: linear-gradient(90deg, #067a6e, hsl(202, 100%, 50%));
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 25px;
+  transition: 0.3s;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.btn:hover{
+  background: linear-gradient(90deg, hsl(202, 100%, 50%), hsl(174, 91%, 25%));
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px){
+  .container{
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  
+}
